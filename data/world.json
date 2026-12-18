@@ -1,0 +1,2246 @@
+{
+ "areas": [
+  {
+   "id": "moss-grotto",
+   "name": "Moss Grotto",
+   "act": 1,
+   "summary": "Where Hornet wakes up as a captive. A mossy cave at the very bottom of Pharloom with the Ruined Chapel and the Moss Mother fight. It is not drawn on the in-game world map.",
+   "connects": [
+    "bone-bottom",
+    "weavenest-atla",
+    "red-memory"
+   ],
+   "x": 28,
+   "y": 94,
+   "wiki": "https://hollowknight.wiki/w/Moss_Grotto",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "bone-bottom",
+   "name": "Bone Bottom",
+   "act": 1,
+   "summary": "The first small town, built in old bones. Pebb's shop, a wish wall and the first Bellway are here.",
+   "connects": [
+    "moss-grotto",
+    "mosshome",
+    "the-marrow",
+    "wormways",
+    "blasted-steps",
+    "shellwood"
+   ],
+   "x": 28,
+   "y": 84,
+   "wiki": "https://hollowknight.wiki/w/Bone_Bottom",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "mosshome",
+   "name": "Mosshome",
+   "act": 1,
+   "summary": "A mossy part of Bone Bottom to its north-east, reached from The Marrow. The Silkspear skill and the Moss Druid are up here.",
+   "connects": [
+    "bone-bottom",
+    "the-marrow",
+    "wormways"
+   ],
+   "x": 36,
+   "y": 72,
+   "wiki": "https://hollowknight.wiki/w/Mosshome",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "the-marrow",
+   "name": "The Marrow",
+   "act": 1,
+   "summary": "Crumbling roads built from the bones of giant bugs, deep in the lowlands east of Bone Bottom. Fight the Bell Beast here to unlock Bellway travel.",
+   "connects": [
+    "bone-bottom",
+    "mosshome",
+    "hunters-march",
+    "deep-docks",
+    "bellhart",
+    "shellwood"
+   ],
+   "x": 46,
+   "y": 80,
+   "wiki": "https://hollowknight.wiki/w/The_Marrow",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "deep-docks",
+   "name": "Deep Docks",
+   "act": 1,
+   "summary": "A hot forge full of lava lakes and docks. Home of the Forge Daughter, Lace's first fight and the Swift Step dash.",
+   "connects": [
+    "the-marrow",
+    "hunters-march",
+    "far-fields",
+    "the-abyss"
+   ],
+   "x": 60,
+   "y": 90,
+   "wiki": "https://hollowknight.wiki/w/Deep_Docks",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "hunters-march",
+   "name": "Hunter's March",
+   "act": 1,
+   "summary": "Warm, leafy tunnels where the Skarr hunters live, between The Marrow and the upper Far Fields. Tough early area with the Chapel of the Beast.",
+   "connects": [
+    "the-marrow",
+    "deep-docks",
+    "far-fields"
+   ],
+   "x": 62,
+   "y": 78,
+   "wiki": "https://hollowknight.wiki/w/Hunter%27s_March",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "far-fields",
+   "name": "Far Fields",
+   "act": 1,
+   "summary": "Big grassy, scorched caves in the eastern lowlands with strong wind updrafts. The main road up to Greymoor; the Seamstress gives you the Drifter's Cloak here.",
+   "connects": [
+    "deep-docks",
+    "hunters-march",
+    "greymoor"
+   ],
+   "x": 80,
+   "y": 74,
+   "wiki": "https://hollowknight.wiki/w/Far_Fields",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "wormways",
+   "name": "Wormways",
+   "act": 1,
+   "summary": "A nest of worm tunnels in the south-west corner of Pharloom, west of Bone Bottom. Alchemist Zylotol lives here and a path leads up to Shellwood.",
+   "connects": [
+    "bone-bottom",
+    "mosshome",
+    "shellwood"
+   ],
+   "x": 12,
+   "y": 76,
+   "wiki": "https://hollowknight.wiki/w/Wormways",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "greymoor",
+   "name": "Greymoor",
+   "act": 1,
+   "summary": "Rainy, gloomy fields in the middle-east of Pharloom. The Halfway Home tavern is here, and Moorwing guards the way to Bellhart.",
+   "connects": [
+    "far-fields",
+    "bellhart",
+    "wisp-thicket",
+    "sinners-road",
+    "verdania"
+   ],
+   "x": 62,
+   "y": 62,
+   "wiki": "https://hollowknight.wiki/w/Greymoor",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "shellwood",
+   "name": "Shellwood",
+   "act": 1,
+   "summary": "A lush underground forest in the middle-west, between Bellhart and the Blasted Steps. Sister Splinter lives here.",
+   "connects": [
+    "bellhart",
+    "blasted-steps",
+    "wormways",
+    "bone-bottom",
+    "the-marrow"
+   ],
+   "x": 32,
+   "y": 58,
+   "wiki": "https://hollowknight.wiki/w/Shellwood",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "bellhart",
+   "name": "Bellhart",
+   "act": 1,
+   "summary": "A town of bells in the middle of Pharloom, between Shellwood and Greymoor. Beat Widow to free it; later it has shops and your own Bellhome.",
+   "connects": [
+    "shellwood",
+    "greymoor",
+    "the-marrow"
+   ],
+   "x": 46,
+   "y": 60,
+   "wiki": "https://hollowknight.wiki/w/Bellhart",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "blasted-steps",
+   "name": "Blasted Steps",
+   "act": 1,
+   "summary": "A stormy desert climb on the western edge of Pharloom. At the very top is the Grand Gate to the Citadel, guarded by the Last Judge.",
+   "connects": [
+    "shellwood",
+    "sands-of-karak",
+    "grand-gate",
+    "bone-bottom"
+   ],
+   "x": 16,
+   "y": 54,
+   "wiki": "https://hollowknight.wiki/w/Blasted_Steps",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "sinners-road",
+   "name": "Sinner's Road",
+   "act": 1,
+   "summary": "A boggy, run-down road under the Citadel, north-east of Greymoor's Halfway Home. Needs Cling Grip; leads to the Mist and Bilewater.",
+   "connects": [
+    "greymoor",
+    "the-mist",
+    "bilewater"
+   ],
+   "x": 68,
+   "y": 50,
+   "wiki": "https://hollowknight.wiki/w/Sinner%27s_Road",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "the-mist",
+   "name": "The Mist",
+   "act": 1,
+   "summary": "A foggy maze between Sinner's Road and Bilewater that leads to the Exhaust Organ. It is not drawn on the world map.",
+   "connects": [
+    "sinners-road",
+    "exhaust-organ",
+    "bilewater"
+   ],
+   "x": 74,
+   "y": 42,
+   "wiki": "https://hollowknight.wiki/w/The_Mist",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "exhaust-organ",
+   "name": "Exhaust Organ",
+   "act": 1,
+   "summary": "A giant organ room at the west end of Bilewater, reached through the Mist. A lift here goes to the Underworks and Choral Chambers.",
+   "connects": [
+    "the-mist",
+    "bilewater",
+    "underworks"
+   ],
+   "x": 80,
+   "y": 50,
+   "wiki": "https://hollowknight.wiki/w/Exhaust_Organ",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "bilewater",
+   "name": "Bilewater",
+   "act": 2,
+   "summary": "Smelly swamps high up in the shadow of the Citadel, east of Sinner's Road. Groal the Great lives in Bilehaven at the top.",
+   "connects": [
+    "sinners-road",
+    "the-mist",
+    "exhaust-organ",
+    "whispering-vaults",
+    "putrified-ducts"
+   ],
+   "x": 88,
+   "y": 40,
+   "wiki": "https://hollowknight.wiki/w/Bilewater",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "putrified-ducts",
+   "name": "Putrified Ducts",
+   "act": 2,
+   "summary": "The dirty drains of the Citadel above Bilewater. The Huntress lives here, and Fleatopia sits at the Pale Lake in the far east.",
+   "connects": [
+    "bilewater",
+    "memorium"
+   ],
+   "x": 90,
+   "y": 22,
+   "wiki": "https://hollowknight.wiki/w/Putrified_Ducts",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "sands-of-karak",
+   "name": "Sands of Karak",
+   "act": 2,
+   "summary": "A coral desert with sandstorms at the far west edge of Pharloom, reached past the Pinstress's balloon house in the Blasted Steps (needs Clawline).",
+   "connects": [
+    "blasted-steps",
+    "coral-tower"
+   ],
+   "x": 10,
+   "y": 34,
+   "wiki": "https://hollowknight.wiki/w/Sands_of_Karak",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "coral-tower",
+   "name": "Coral Tower",
+   "act": 2,
+   "summary": "A tall coral tower in the west of the Sands of Karak, home of the Order of Karak.",
+   "connects": [
+    "sands-of-karak"
+   ],
+   "x": 4,
+   "y": 22,
+   "wiki": "https://hollowknight.wiki/w/Coral_Tower",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "grand-gate",
+   "name": "Grand Gate",
+   "act": 2,
+   "summary": "The golden entrance to the Citadel at the top of the Blasted Steps. After the Last Judge a lift crashes down into the Underworks.",
+   "connects": [
+    "blasted-steps",
+    "underworks",
+    "choral-chambers"
+   ],
+   "x": 28,
+   "y": 38,
+   "wiki": "https://hollowknight.wiki/w/Grand_Gate",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "underworks",
+   "name": "Underworks",
+   "act": 2,
+   "summary": "The Citadel's machine rooms, split into a west and east half. You escape up from here into the Choral Chambers; the Twelfth Architect is in the east.",
+   "connects": [
+    "grand-gate",
+    "choral-chambers",
+    "whiteward",
+    "wisp-thicket",
+    "whispering-vaults",
+    "exhaust-organ"
+   ],
+   "x": 42,
+   "y": 42,
+   "wiki": "https://hollowknight.wiki/w/Underworks",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "wisp-thicket",
+   "name": "Wisp Thicket",
+   "act": 2,
+   "summary": "A tiny dark forest at the top-left of Greymoor full of burning bugs. Father of the Flame lives here; needs Faydown Cloak.",
+   "connects": [
+    "greymoor",
+    "underworks"
+   ],
+   "x": 50,
+   "y": 50,
+   "wiki": "https://hollowknight.wiki/w/Wisp_Thicket",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "choral-chambers",
+   "name": "Choral Chambers",
+   "act": 2,
+   "summary": "The big singing heart of the Citadel. Most Citadel areas branch off from here, and the Grand Bellway is in its bottom right.",
+   "connects": [
+    "underworks",
+    "grand-gate",
+    "whiteward",
+    "the-slab",
+    "high-halls",
+    "songclave",
+    "memorium",
+    "cogwork-core",
+    "whispering-vaults",
+    "the-cradle"
+   ],
+   "x": 46,
+   "y": 31,
+   "wiki": "https://hollowknight.wiki/w/Choral_Chambers",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "songclave",
+   "name": "Songclave",
+   "act": 2,
+   "summary": "A safe hub town in the north-east corner of the Choral Chambers, woken up by ringing the First Shrine bell. Jubilana and a wish wall are here.",
+   "connects": [
+    "choral-chambers",
+    "memorium",
+    "whispering-vaults"
+   ],
+   "x": 66,
+   "y": 22,
+   "wiki": "https://hollowknight.wiki/w/Songclave",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "whiteward",
+   "name": "Whiteward",
+   "act": 2,
+   "summary": "The Citadel's old hospital, reached by a lift in the south-west of the Choral Chambers using the White Key. The Unravelled lurks below.",
+   "connects": [
+    "choral-chambers",
+    "underworks"
+   ],
+   "x": 58,
+   "y": 38,
+   "wiki": "https://hollowknight.wiki/w/Whiteward",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "high-halls",
+   "name": "High Halls",
+   "act": 2,
+   "summary": "Grand halls high above the top-left of the Choral Chambers. Needs Clawline; has a big arena gauntlet in the Forum.",
+   "connects": [
+    "choral-chambers",
+    "cogwork-core"
+   ],
+   "x": 36,
+   "y": 16,
+   "wiki": "https://hollowknight.wiki/w/High_Halls",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "memorium",
+   "name": "Memorium",
+   "act": 2,
+   "summary": "A memory garden near the top of the Citadel, off the long hallway between Songclave and Cogwork Core. Needs Faydown Cloak.",
+   "connects": [
+    "choral-chambers",
+    "songclave",
+    "cogwork-core",
+    "putrified-ducts"
+   ],
+   "x": 58,
+   "y": 13,
+   "wiki": "https://hollowknight.wiki/w/Memorium",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "cogwork-core",
+   "name": "Cogwork Core",
+   "act": 2,
+   "summary": "A huge clockwork machine in the upper Citadel and the main way up to the Cradle. The Cogwork Dancers fight here.",
+   "connects": [
+    "choral-chambers",
+    "memorium",
+    "high-halls",
+    "the-cradle",
+    "whispering-vaults"
+   ],
+   "x": 50,
+   "y": 20,
+   "wiki": "https://hollowknight.wiki/w/Cogwork_Core",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "the-cradle",
+   "name": "The Cradle",
+   "act": 2,
+   "summary": "The highest peak of Pharloom, the crown of the Citadel, where Grand Mother Silk sleeps. The final area of Act 2.",
+   "connects": [
+    "cogwork-core",
+    "choral-chambers"
+   ],
+   "x": 50,
+   "y": 5,
+   "wiki": "https://hollowknight.wiki/w/The_Cradle",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "whispering-vaults",
+   "name": "Whispering Vaults",
+   "act": 2,
+   "summary": "Quiet library vaults on the east side of the Citadel. Trobbio performs on the Stage, and a hidden path leads to Bilewater.",
+   "connects": [
+    "cogwork-core",
+    "songclave",
+    "choral-chambers",
+    "underworks",
+    "bilewater"
+   ],
+   "x": 76,
+   "y": 30,
+   "wiki": "https://hollowknight.wiki/w/Whispering_Vaults",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "the-slab",
+   "name": "The Slab",
+   "act": 2,
+   "summary": "A dark prison west of the Choral Chambers. Wardenflies can carry Hornet here early! It leads on to Mount Fay.",
+   "connects": [
+    "choral-chambers",
+    "mount-fay"
+   ],
+   "x": 22,
+   "y": 26,
+   "wiki": "https://hollowknight.wiki/w/The_Slab",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "mount-fay",
+   "name": "Mount Fay",
+   "act": 2,
+   "summary": "A freezing icy mountain west of The Slab, at the top-left of Pharloom. Climb it to get the Faydown Cloak.",
+   "connects": [
+    "the-slab"
+   ],
+   "x": 10,
+   "y": 12,
+   "wiki": "https://hollowknight.wiki/w/Mount_Fay",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "weavenest-atla",
+   "name": "Weavenest Atla",
+   "act": 1,
+   "summary": "An old Weaver home east of Moss Grotto, opened with a Needolin door. Holds the Needolin's next secrets and an elevator.",
+   "connects": [
+    "moss-grotto"
+   ],
+   "x": 40,
+   "y": 93,
+   "wiki": "https://hollowknight.wiki/w/Weavenest_Atla",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "verdania",
+   "name": "Verdania",
+   "act": 3,
+   "summary": "A green dream-like land only in Act 3, reached through a path in eastern Greymoor after freeing the Green Prince.",
+   "connects": [
+    "greymoor"
+   ],
+   "x": 90,
+   "y": 62,
+   "wiki": "https://hollowknight.wiki/w/Verdania",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "the-abyss",
+   "name": "The Abyss",
+   "act": 3,
+   "summary": "A dark void at the very bottom of the world, reached by the Diving Bell in Deep Docks in Act 3. You get Silk Soar here.",
+   "connects": [
+    "deep-docks"
+   ],
+   "x": 66,
+   "y": 98,
+   "wiki": "https://hollowknight.wiki/w/The_Abyss_(Silksong)",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "red-memory",
+   "name": "Red Memory",
+   "act": 3,
+   "summary": "A foggy memory world in Act 3. The Snail Shamans in the Ruined Chapel send Hornet here after she brings them old hearts. Not on the world map.",
+   "connects": [
+    "moss-grotto"
+   ],
+   "x": 92,
+   "y": 92,
+   "wiki": "https://hollowknight.wiki/w/Red_Memory",
+   "img": "",
+   "imgFile": ""
+  },
+  {
+   "id": "sea-of-sorrow",
+   "name": "Sea of Sorrow (expansion)",
+   "act": 3,
+   "summary": "Free expansion area. Only here if the game has the Sea of Sorrow update.",
+   "connects": [],
+   "x": 5,
+   "y": 92,
+   "wiki": "https://hollowknight.wiki/w/Sea_of_Sorrow",
+   "img": "",
+   "imgFile": ""
+  }
+ ],
+ "benches": [
+  {
+   "id": "bench-ruined-chapel",
+   "name": "Ruined Chapel Bench",
+   "area": "moss-grotto",
+   "where": "In the Ruined Chapel, just before the Moss Mother fight. The very first bench in the game.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-bone-bottom",
+   "name": "Bone Bottom Bench",
+   "area": "bone-bottom",
+   "where": "In Bone Bottom town.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-mosshome",
+   "name": "Mosshome Bench",
+   "area": "mosshome",
+   "where": "At the start of Mosshome near Shakra. Unlocked by a lever.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-moss-druid",
+   "name": "Moss Druid Bench",
+   "area": "mosshome",
+   "where": "At the entrance to the Moss Druid's cave in Mosshome.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-marrow-first",
+   "name": "Marrow Bench",
+   "area": "the-marrow",
+   "where": "On the bottom layer of The Marrow. Costs 30 Rosaries.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-marrow-bellway",
+   "name": "Marrow Bellway Bench",
+   "area": "the-marrow",
+   "where": "Next to The Marrow Bellway after beating the Bell Beast. Part of a Bell Shrine.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-marrow-flea-caravan",
+   "name": "Marrow Flea Caravan Bench",
+   "area": "the-marrow",
+   "where": "Part of the Flea Caravan; it goes away when the caravan moves.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-marrow-prison",
+   "name": "Marrow Prison Bench",
+   "area": "the-marrow",
+   "where": "Near the little prison where Grindle is locked up, by the entrance to Hunter's March.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-hunters-march",
+   "name": "Hunter's March Bench",
+   "area": "hunters-march",
+   "where": "The only bench in Hunter's March. Careful: it is a trap! Hit the mechanism to the left first.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-deep-docks-entrance",
+   "name": "Deep Docks Entrance Bench",
+   "area": "deep-docks",
+   "where": "Follow the arrows from the start of Deep Docks. Costs 30 Rosaries.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-forge-daughter",
+   "name": "Forge Daughter Bench",
+   "area": "deep-docks",
+   "where": "Just before the Forge Daughter's shop.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-deep-docks-lace",
+   "name": "Deep Docks Bell Shrine Bench",
+   "area": "deep-docks",
+   "where": "Sit here after defeating Lace. Part of a Bell Shrine.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-far-fields-west",
+   "name": "Far Fields West Bench",
+   "area": "far-fields",
+   "where": "North of Lace's arena at the very west of Far Fields. Costs 30 Rosaries.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-far-fields-bellway",
+   "name": "Far Fields Bellway Bench",
+   "area": "far-fields",
+   "where": "Next to the Far Fields Bellway. Costs 30 Rosaries.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-seamstress",
+   "name": "Seamstress Bench",
+   "area": "far-fields",
+   "where": "Inside the Seamstress's house.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-weavenest-cindril",
+   "name": "Weavenest Cindril Bench",
+   "area": "far-fields",
+   "where": "At the start of the Weavenest Cindril speed challenge in the far east of Far Fields.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-pilgrims-rest",
+   "name": "Pilgrim's Rest Bench",
+   "area": "far-fields",
+   "where": "Inside Mort's house in Pilgrim's Rest. Costs 30 Rosaries each time unless you break the door.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-greymoor-shakra",
+   "name": "Greymoor Shakra Bench",
+   "area": "greymoor",
+   "where": "Right after arriving from Far Fields. It disappears when Shakra moves on.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-greymoor-bell-shrine",
+   "name": "Greymoor Bell Shrine Bench",
+   "area": "greymoor",
+   "where": "Above the main ground, after clearing the Craw section on the right of Greymoor.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-halfway-home",
+   "name": "Halfway Home Bench",
+   "area": "greymoor",
+   "where": "Inside the Halfway Home with Nuu and Creige.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-greymoor-flea-caravan",
+   "name": "Greymoor Flea Caravan Bench",
+   "area": "greymoor",
+   "where": "At the very west of Greymoor. Part of the Flea Caravan; goes away when it moves.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-bellhart",
+   "name": "Bellhart Bench",
+   "area": "bellhart",
+   "where": "The main bench in Bellhart.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-bellhome",
+   "name": "Bellhome Bench",
+   "area": "bellhart",
+   "where": "In your own Bellhome (after Bellhart's Glory gives you the key).",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-widow",
+   "name": "Widow Bell Shrine Bench",
+   "area": "bellhart",
+   "where": "Opens after defeating Widow. Part of a Bell Shrine.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-shellwood-central",
+   "name": "Shellwood Central Bench",
+   "area": "shellwood",
+   "where": "In the centre of Shellwood.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-shellwood-bell-shrine",
+   "name": "Shellwood Bell Shrine Bench",
+   "area": "shellwood",
+   "where": "At the very south-west of Shellwood. Part of a Bell Shrine.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-shellwood-bellway",
+   "name": "Shellwood Bellway Bench",
+   "area": "shellwood",
+   "where": "Next to the Shellwood Bellway.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-alchemist-zylotol",
+   "name": "Alchemist Zylotol Bench",
+   "area": "wormways",
+   "where": "In the room with Alchemist Zylotol.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-sinners-road-broken",
+   "name": "Sinner's Road Broken Bench",
+   "area": "sinners-road",
+   "where": "Left of the main tall room. Finish a tricky parkour challenge first to fix it.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-styx",
+   "name": "Styx Bench",
+   "area": "sinners-road",
+   "where": "Appears in Styx's room after you beat the Muckroaches there.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-weavenest-atla",
+   "name": "Weavenest Atla Bench",
+   "area": "weavenest-atla",
+   "where": "At the bottom of Weavenest Atla, next to the elevator.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-blasted-steps-start",
+   "name": "Blasted Steps Start Bench",
+   "area": "blasted-steps",
+   "where": "The first bench in Blasted Steps, at the start of the climb.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-pinstress",
+   "name": "Pinstress Bench",
+   "area": "blasted-steps",
+   "where": "In the Pinstress's floating house in the west of Blasted Steps.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-blasted-steps-bellway",
+   "name": "Blasted Steps Bellway Bench",
+   "area": "blasted-steps",
+   "where": "Next to the Blasted Steps Bellway.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-blasted-steps-flea-caravan",
+   "name": "Blasted Steps Flea Caravan Bench",
+   "area": "blasted-steps",
+   "where": "Part of the Flea Caravan; goes away when it moves.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-exhaust-organ",
+   "name": "Exhaust Organ Bench",
+   "area": "exhaust-organ",
+   "where": "Right in the main room of the Exhaust Organ.",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "bench-deep-docks-steam-room",
+   "name": "Deep Docks Steam Room Bench",
+   "area": "deep-docks",
+   "where": "Shortcut back to the Forge Daughter, opened after beating Forebrothers Signis & Gron.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-witch-crest",
+   "name": "Witch Crest Bench",
+   "area": "shellwood",
+   "where": "In a hidden part of Shellwood opened during the Rite of Rebirth wish.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-underworks-start",
+   "name": "Underworks Start Bench",
+   "area": "underworks",
+   "where": "First bench after the lift from the Grand Gate crashes down. Costs 15 Rosaries per use.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-the-unravelled",
+   "name": "The Unravelled Bench",
+   "area": "underworks",
+   "where": "Far north of the Underworks, also reached after beating The Unravelled. Costs 15 Rosaries per use.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-twelfth-architect",
+   "name": "Twelfth Architect Bench",
+   "area": "underworks",
+   "where": "Near the Twelfth Architect's shop.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-wisp-thicket",
+   "name": "Wisp Thicket Bench",
+   "area": "wisp-thicket",
+   "where": "In the centre of Wisp Thicket.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-choral-chambers-entrance",
+   "name": "Choral Chambers Entrance Bench",
+   "area": "choral-chambers",
+   "where": "Found right after you climb out of the Underworks.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-citadel-spa",
+   "name": "Citadel Spa Bench",
+   "area": "choral-chambers",
+   "where": "Inside the Citadel Spa in the west of the Choral Chambers.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-choral-chambers-central",
+   "name": "Choral Chambers Central Bench",
+   "area": "choral-chambers",
+   "where": "On the way to the eastern shortcut, below Loyal Mergwin's dining room.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-grand-bellway",
+   "name": "Grand Bellway Bench",
+   "area": "choral-chambers",
+   "where": "Next to the Grand Bellway.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-songclave-shrine",
+   "name": "First Shrine Bench",
+   "area": "songclave",
+   "where": "The first Songclave bench, in the First Shrine. Ring the bell to wake the Caretaker.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-songclave",
+   "name": "Songclave Bench",
+   "area": "songclave",
+   "where": "The main bench of Songclave.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-high-halls-entrance",
+   "name": "High Halls Entrance Bench",
+   "area": "choral-chambers",
+   "where": "North-west corner of the Choral Chambers, where High Halls begins.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-high-halls-gauntlet",
+   "name": "High Halls Gauntlet Bench",
+   "area": "high-halls",
+   "where": "Just before the big arena gauntlet.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-cogwork-dancers",
+   "name": "Cogwork Dancers Bench",
+   "area": "cogwork-core",
+   "where": "Opens after defeating the Cogwork Dancers.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-cardinius",
+   "name": "Cardinius Bench",
+   "area": "whispering-vaults",
+   "where": "In Vaultkeeper Cardinius's room.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-sacred-cylinder",
+   "name": "Sacred Cylinder Bench",
+   "area": "whispering-vaults",
+   "where": "Just before the Sacred Cylinder, after climbing up from the Underworks.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-memorium",
+   "name": "Memorium Bench",
+   "area": "memorium",
+   "where": "At the very start of the Memorium.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-whiteward-elevator",
+   "name": "Whiteward Elevator Bench",
+   "area": "whiteward",
+   "where": "At Whiteward's entrance, behind the White Key lift.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-slab-bellway",
+   "name": "The Slab Bellway Bench",
+   "area": "the-slab",
+   "where": "Next to The Slab Bellway. A Flea hides above it.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-slab-map",
+   "name": "The Slab Map Bench",
+   "area": "the-slab",
+   "where": "In a small room right of The Slab's centre, where The Slab map is.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-slab-arena",
+   "name": "The Slab Arena Bench",
+   "area": "the-slab",
+   "where": "After the snowy roof; an enemy gauntlet comes next.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-slab-after-arena",
+   "name": "The Slab After Arena Bench",
+   "area": "the-slab",
+   "where": "Opens after clearing the arena gauntlet.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-mount-fay-shakra",
+   "name": "Mount Fay Shakra Bench",
+   "area": "mount-fay",
+   "where": "Right after arriving from The Slab. Disappears when Shakra moves on.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-mount-fay-hut",
+   "name": "Mount Fay Hut Bench",
+   "area": "mount-fay",
+   "where": "In a campfire hut after the first part of Mount Fay.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-mount-fay-ruined-tool",
+   "name": "Mount Fay Top Bench",
+   "area": "mount-fay",
+   "where": "The highest bench on Mount Fay.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-mount-fay-breakable-wall",
+   "name": "Mount Fay Hidden Bench",
+   "area": "mount-fay",
+   "where": "Behind a breakable wall below where the Pinstress moves in Act 3.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-sands-of-karak-red",
+   "name": "Sands of Karak Red Bench",
+   "area": "sands-of-karak",
+   "where": "Far east of the Sands, north of the Grand Gate, surrounded by red plants.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-coral-tower",
+   "name": "Coral Tower Bench",
+   "area": "coral-tower",
+   "where": "At the far right edge of the Coral Tower.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-bilewater-bellway",
+   "name": "Bilewater Bellway Bench",
+   "area": "bilewater",
+   "where": "Next to the Bilewater Bellway. Costs 60 Rosaries.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-bilewater-secret",
+   "name": "Bilewater Secret Bench",
+   "area": "bilewater",
+   "where": "The usual starting point for the Groal the Great fight.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-bilehaven",
+   "name": "Bilehaven Bench",
+   "area": "bilewater",
+   "where": "Appears in the arena after defeating Groal the Great.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-putrified-ducts-bellway",
+   "name": "Putrified Ducts Bellway Bench",
+   "area": "putrified-ducts",
+   "where": "Next to the Putrified Ducts Bellway. Costs 60 Rosaries.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-huntress",
+   "name": "Huntress Bench",
+   "area": "putrified-ducts",
+   "where": "Next to the Huntress in the west of the Putrified Ducts.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-fleatopia",
+   "name": "Fleatopia Bench",
+   "area": "putrified-ducts",
+   "where": "Appears in Fleatopia (Pale Lake) once the Flea Caravan moves there.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-the-cradle",
+   "name": "The Cradle Bench",
+   "area": "the-cradle",
+   "where": "Close to the Ventrica station.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-surface-path",
+   "name": "Surface Path Bench",
+   "area": "the-cradle",
+   "where": "At the start of the surface path to the Nameless Town.",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "bench-snail-shaman",
+   "name": "Snail Shaman Bench",
+   "area": "moss-grotto",
+   "where": "In a Ruined Chapel room with the Snail Shaman (Act 3).",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-diving-bell-docks",
+   "name": "Diving Bell Bench (Deep Docks)",
+   "area": "deep-docks",
+   "where": "Inside the Diving Bell.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-abyss-escape-end",
+   "name": "Abyss Escape End Bench",
+   "area": "deep-docks",
+   "where": "Found after you escape from The Abyss.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-far-fields-sprintmaster",
+   "name": "Sprintmaster Bench",
+   "area": "far-fields",
+   "where": "Near Sprintmaster Swift's race challenge.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-karmelita",
+   "name": "Karmelita Bench",
+   "area": "far-fields",
+   "where": "Near the entrance to Skarrsinger Karmelita. Reach it with Silk Soar.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-verdania",
+   "name": "Verdania Bench",
+   "area": "verdania",
+   "where": "In a dark corner before the memory sequence.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-diving-bell-abyss",
+   "name": "Diving Bell Bench (Abyss)",
+   "area": "the-abyss",
+   "where": "Inside the Diving Bell when it reaches The Abyss.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-void",
+   "name": "Void Bench",
+   "area": "the-abyss",
+   "where": "At the very bottom of The Abyss.",
+   "act": 3,
+   "verified": true
+  },
+  {
+   "id": "bench-abyss-escape-start",
+   "name": "Abyss Escape Start Bench",
+   "area": "the-abyss",
+   "where": "At the start of the escape run.",
+   "act": 3,
+   "verified": true
+  }
+ ],
+ "vendors": [
+  {
+   "id": "pebb",
+   "name": "Pebb",
+   "area": "bone-bottom",
+   "where": "Shop on the surface of Bone Bottom, next to the Bellway.",
+   "sells": "Magnetite Brooch 120, Mask Shard 300, Craftmetal 60, Simple Key 500, Rosary String 80",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "forge-daughter",
+   "name": "Forge Daughter",
+   "area": "deep-docks",
+   "where": "In Deep Docks after a trap fight; hit the levers to ride the platform up. A bench is right before her.",
+   "sells": "Tool crafting: Sting Shard 140, Magma Bell 110 (both need Craftmetal), Crafting Kit 180, Shard Bundle 50",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "frey",
+   "name": "Frey",
+   "area": "bellhart",
+   "where": "In Bellhart, west of the bench, after Widow is defeated.",
+   "sells": "Multibinder, Spool Fragment, Memory Locket, Rosary Necklace, Shard Bundle, Bellhome furniture (Desk, Gleamlights, Bell Lacquer, Personal Spa, Gramophone)",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "relic-seeker-scrounge",
+   "name": "Relic Seeker Scrounge",
+   "area": "bellhart",
+   "where": "In her bell in the middle of Bellhart, after Widow is defeated.",
+   "sells": "Buys relics you find for Rosaries",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "pinmaster-plinney",
+   "name": "Pinmaster Plinney",
+   "area": "bellhart",
+   "where": "In Bellhart.",
+   "sells": "Needle upgrades (sharpens your needle; start of the Pinmaster's Oil wish)",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "mottled-skarr",
+   "name": "Mottled Skarr",
+   "area": "hunters-march",
+   "where": "From the Hunter's March bench go right, ride the updraft, smash left and run through the traps.",
+   "sells": "Curveclaw 140, Fractured Mask 260, Shard Bundle 50",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "mort",
+   "name": "Mort",
+   "area": "far-fields",
+   "where": "In his house at Pilgrim's Rest in Far Fields (also a bench).",
+   "sells": "Weighted Belt 160, Tool Pouch 220, Memory Locket 150, Rosary String 80",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "creige",
+   "name": "Creige",
+   "area": "greymoor",
+   "where": "At the Halfway Home in central Greymoor. Climb over the roof and unlock the west door from inside.",
+   "sells": "Nectar 10 (heals and gives Silk), Vintage Nectar 480 (via Great Taste of Pharloom)",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "grishkin",
+   "name": "Grishkin (Flea Caravan)",
+   "area": "the-marrow",
+   "where": "Travels with the Flea Caravan: The Marrow, then Greymoor, Blasted Steps and finally Fleatopia.",
+   "sells": "Flea Brew refills 30 (free once the Festival of the Flea starts)",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "kratt",
+   "name": "Kratt (Flea Caravan)",
+   "area": "greymoor",
+   "where": "Found trapped in silk in a cave near the Halfway Home in Greymoor (needs Cling Grip); then joins the Flea Caravan.",
+   "sells": "Hot spa: restores Health and Silk for a few Rosaries",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "lumble-the-lucky",
+   "name": "Lumble the Lucky",
+   "area": "blasted-steps",
+   "where": "At the end of a long tunnel west of the bench by the Blasted Steps Bellway.",
+   "sells": "Dice game for Rosaries; win all his Rosaries for the Magnetite Dice",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "skynx",
+   "name": "Skynx",
+   "area": "sinners-road",
+   "where": "Easternmost room of Sinner's Road, behind a breakable wall next to Styx's first bench. Steel Soul mode only.",
+   "sells": "Trades Rosaries for Silkeaters",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "grindle",
+   "name": "Grindle",
+   "area": "blasted-steps",
+   "where": "Locked in a prison cell in The Marrow at first; later sets up shop in the Blasted Steps (needs Faydown Cloak).",
+   "sells": "Thief's Mark, Snitch Pick, Spool Fragment, Psalm Cylinder, Crafting Kit, Rosary String; more items in Act 3",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "loddie",
+   "name": "Loddie",
+   "area": "the-marrow",
+   "where": "In the old Marrow prison where Grindle was held, after Widow is defeated (gone in Act 3).",
+   "sells": "Pin-throwing game, 25 Rosaries per round: prizes are a Tool Pouch upgrade, a Heavy Rosary Necklace, then Rosaries",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "jubilana",
+   "name": "Jubilana",
+   "area": "songclave",
+   "where": "Opens her shop in Songclave after the wish The Wandering Merchant.",
+   "sells": "Ascendant's Grip 350, Mask Shard 750, Simple Key 650, Spool Extender 720, Rosary String 80",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "twelfth-architect",
+   "name": "Twelfth Architect",
+   "area": "underworks",
+   "where": "In the Cauldron in the east Underworks (needs Clawline). A bench is nearby.",
+   "sells": "Tool crafting: Silkshot, Cogwork Wheel, Sawtooth Circlet, Scuttlebrace; Crafting Kit upgrade, Architect's Key, Shard Bundle",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "vaultkeeper-cardinius",
+   "name": "Vaultkeeper Cardinius",
+   "area": "whispering-vaults",
+   "where": "An eastern room off the tall central room of the Whispering Vaults, under a sign with a pointy hat.",
+   "sells": "Buys Psalm Cylinders (200) and the Sacred Cylinder (320) for Rosaries",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "vog",
+   "name": "Vog",
+   "area": "putrified-ducts",
+   "where": "Hidden area right above the Putrified Ducts Bellway, through the passage below the station.",
+   "sells": "Flea map pins that show lost Fleas, 80-150 Rosaries each",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "shakra-the-marrow",
+   "name": "Shakra (Map Seller) - The Marrow",
+   "area": "the-marrow",
+   "where": "First met in The Marrow, near the top-left, before the Bell Beast fight.",
+   "sells": "Mosslands Map 40, Marrow Map 50; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-bone-bottom",
+   "name": "Shakra (Map Seller) - Bone Bottom",
+   "area": "bone-bottom",
+   "where": "On a ledge on the east side after the Bell Beast is beaten. Hit the bell on her ring pole to call her. She leaves after Widow is beaten.",
+   "sells": "Mosslands Map 40, Marrow Map 50; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-deep-docks",
+   "name": "Shakra (Map Seller) - Deep Docks",
+   "area": "deep-docks",
+   "where": "Early in Deep Docks while she travels.",
+   "sells": "Deep Docks Map 50; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-far-fields",
+   "name": "Shakra (Map Seller) - Far Fields",
+   "area": "far-fields",
+   "where": "In Far Fields while she travels.",
+   "sells": "Far Fields Map 50; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-hunters-march",
+   "name": "Shakra (Map Seller) - Hunter's March",
+   "area": "hunters-march",
+   "where": "Helps you in the arena fight (if you have not been to Greymoor, Bellhart or Shellwood yet), or later in the long tunnel to the Chapel of the Beast.",
+   "sells": "Hunter's March Map 70; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-wormways",
+   "name": "Shakra (Map Seller) - Wormways",
+   "area": "wormways",
+   "where": "In the Wormways while she travels.",
+   "sells": "Wormways Map 70; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-greymoor",
+   "name": "Shakra (Map Seller) - Greymoor",
+   "area": "greymoor",
+   "where": "Right after arriving from Far Fields, next to a bench.",
+   "sells": "Greymoor Map 70 (includes Wisp Thicket); also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-bellhart",
+   "name": "Shakra (Map Seller) - Bellhart",
+   "area": "bellhart",
+   "where": "On a ledge on the east side after Widow is beaten. Hit her ring pole to call her.",
+   "sells": "Bellhart Map 40; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-shellwood",
+   "name": "Shakra (Map Seller) - Shellwood",
+   "area": "shellwood",
+   "where": "In Shellwood while she travels.",
+   "sells": "Shellwood Map 70; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-blasted-steps",
+   "name": "Shakra (Map Seller) - Blasted Steps",
+   "area": "blasted-steps",
+   "where": "In the Blasted Steps while she travels.",
+   "sells": "Blasted Steps Map 70; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-sinners-road",
+   "name": "Shakra (Map Seller) - Sinner's Road",
+   "area": "sinners-road",
+   "where": "In Sinner's Road while she travels.",
+   "sells": "Sinner's Road Map 90; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 1,
+   "verified": true
+  },
+  {
+   "id": "shakra-bilewater",
+   "name": "Shakra (Map Seller) - Bilewater",
+   "area": "bilewater",
+   "where": "In Bilewater while she travels.",
+   "sells": "Bilewater Map 90; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "shakra-mount-fay",
+   "name": "Shakra (Map Seller) - Mount Fay",
+   "area": "mount-fay",
+   "where": "Right after arriving from The Slab, next to a bench.",
+   "sells": "Mount Fay Map 40; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 2,
+   "verified": true
+  },
+  {
+   "id": "shakra-sands-of-karak",
+   "name": "Shakra (Map Seller) - Sands of Karak",
+   "area": "sands-of-karak",
+   "where": "In the Sands of Karak while she travels.",
+   "sells": "Sands of Karak Map 90; also Quill 50, Compass 70, map pins (Bench/Bellway/Vendor 60) and markers",
+   "act": 2,
+   "verified": true
+  }
+ ],
+ "quests": [
+  {
+   "id": "berry-picking",
+   "name": "Berry Picking",
+   "giver": "Moss Druid",
+   "area": "mosshome",
+   "act": 1,
+   "where": "Talk to the Moss Druid in its cave at the top right of Mosshome (also on the Bone Bottom wish wall). Gather Mossberries.",
+   "reward": "Druid's Eye",
+   "verified": true
+  },
+  {
+   "id": "bone-bottom-repairs",
+   "name": "Bone Bottom Repairs",
+   "giver": "Flick the Fixer",
+   "area": "bone-bottom",
+   "act": 1,
+   "where": "Donate Rosaries on the Bone Bottom wish wall.",
+   "reward": "Helps fix Bone Bottom (leads to A Lifesaving Bridge)",
+   "verified": true
+  },
+  {
+   "id": "a-lifesaving-bridge",
+   "name": "A Lifesaving Bridge",
+   "giver": "Flick the Fixer",
+   "area": "bone-bottom",
+   "act": 1,
+   "where": "Donate Rosaries on the Bone Bottom wish wall.",
+   "reward": "A bridge over the hole down to Moss Grotto",
+   "verified": true
+  },
+  {
+   "id": "garb-of-the-pilgrims",
+   "name": "Garb of the Pilgrims",
+   "giver": "Residents of Bone Bottom",
+   "area": "bone-bottom",
+   "act": 1,
+   "where": "Hunt wish from the Bone Bottom wish wall.",
+   "reward": "Rosary Necklace",
+   "verified": true
+  },
+  {
+   "id": "the-terrible-tyrant",
+   "name": "The Terrible Tyrant",
+   "giver": "Residents of Bone Bottom",
+   "area": "bone-bottom",
+   "act": 1,
+   "where": "Grand Hunt from the Bone Bottom wish wall.",
+   "reward": "Heavy Rosary Necklace",
+   "verified": true
+  },
+  {
+   "id": "volatile-flintbeetles",
+   "name": "Volatile Flintbeetles",
+   "giver": "Residents of Bone Bottom",
+   "area": "bone-bottom",
+   "act": 1,
+   "where": "Hunt wish from the Bone Bottom wish wall.",
+   "reward": "Memory Locket",
+   "verified": true
+  },
+  {
+   "id": "the-lost-fleas",
+   "name": "The Lost Fleas",
+   "giver": "Fleamaster Mooshka",
+   "area": "the-marrow",
+   "act": 1,
+   "where": "Talk to Mooshka at the Flea Caravan in The Marrow or take it from the Bone Bottom wish wall. Rescue lost Fleas all over Pharloom.",
+   "reward": "Flea Brew",
+   "verified": true
+  },
+  {
+   "id": "flexile-spines",
+   "name": "Flexile Spines",
+   "giver": "Seamstress",
+   "area": "far-fields",
+   "act": 1,
+   "where": "Talk to the Seamstress in her house in Far Fields and hunt for spines.",
+   "reward": "Drifter's Cloak",
+   "verified": true
+  },
+  {
+   "id": "learn-bugs-of-pharloom",
+   "name": "LEARN: Bugs of Pharloom",
+   "giver": "Nuu",
+   "area": "greymoor",
+   "act": 1,
+   "where": "Talk to Nuu at the Halfway Home in Greymoor. Fill your Hunter's Journal by defeating enemies.",
+   "reward": "Tool Pouch expansion",
+   "verified": true
+  },
+  {
+   "id": "rite-of-the-pollip",
+   "name": "Rite of the Pollip",
+   "giver": "Greyroot",
+   "area": "shellwood",
+   "act": 1,
+   "where": "Talk to Greyroot in Shellwood.",
+   "reward": "Pollip Pouch",
+   "verified": true
+  },
+  {
+   "id": "pinmasters-oil",
+   "name": "Pinmaster's Oil",
+   "giver": "Pinmaster Plinney",
+   "area": "bellhart",
+   "act": 1,
+   "where": "Talk to Pinmaster Plinney in Bellhart.",
+   "reward": "Needle upgrade",
+   "verified": true
+  },
+  {
+   "id": "restoration-of-bellhart",
+   "name": "Restoration of Bellhart",
+   "giver": "Pavo",
+   "area": "bellhart",
+   "act": 1,
+   "where": "Donate Rosaries on the Bellhart wish wall.",
+   "reward": "Leads to Bellhart's Glory",
+   "verified": true
+  },
+  {
+   "id": "silver-bells",
+   "name": "Silver Bells",
+   "giver": "Residents of Bellhart",
+   "area": "bellhart",
+   "act": 1,
+   "where": "Gather wish from the Bellhart wish wall.",
+   "reward": "Rosary Necklace",
+   "verified": true
+  },
+  {
+   "id": "my-missing-courier",
+   "name": "My Missing Courier",
+   "giver": "Frey",
+   "area": "bellhart",
+   "act": 1,
+   "where": "Take it from the Bellhart wish wall for Frey.",
+   "reward": "Frey sells more items",
+   "verified": true
+  },
+  {
+   "id": "crawbug-clearing",
+   "name": "Crawbug Clearing",
+   "giver": "Creige",
+   "area": "greymoor",
+   "act": 1,
+   "where": "From the Bellhart wish wall: gather 25 Ragpelt for Creige's scarecraw at the Halfway Home.",
+   "reward": "Crafting Kit",
+   "verified": true
+  },
+  {
+   "id": "alchemists-assistant",
+   "name": "Alchemist's Assistant",
+   "giver": "Alchemist Zylotol",
+   "area": "wormways",
+   "act": 1,
+   "where": "Talk to Alchemist Zylotol in the Wormways.",
+   "reward": "Plasmium Phial",
+   "verified": true
+  },
+  {
+   "id": "roach-guts",
+   "name": "Roach Guts",
+   "giver": "Crull and Benjin",
+   "area": "sinners-road",
+   "act": 1,
+   "where": "Talk to Crull and Benjin in Sinner's Road.",
+   "reward": "Tacks",
+   "verified": true
+  },
+  {
+   "id": "an-icon-of-hope",
+   "name": "An Icon of Hope",
+   "giver": "Flick the Fixer",
+   "area": "bone-bottom",
+   "act": 2,
+   "where": "Donate Rosaries on the Bone Bottom wish wall.",
+   "reward": "Hornet Statuette (a statue of Flick)",
+   "verified": true
+  },
+  {
+   "id": "bellharts-glory",
+   "name": "Bellhart's Glory",
+   "giver": "Pavo",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Donate Rosaries on the Bellhart wish wall.",
+   "reward": "Bellhome Key",
+   "verified": true
+  },
+  {
+   "id": "my-missing-brother",
+   "name": "My Missing Brother",
+   "giver": "Courier Tipp",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Take it from the Bellhart wish wall after My Missing Courier.",
+   "reward": "Unlocks Delivery wishes",
+   "verified": true
+  },
+  {
+   "id": "great-taste-of-pharloom",
+   "name": "Great Taste of Pharloom",
+   "giver": "Loyal Mergwin",
+   "area": "choral-chambers",
+   "act": 2,
+   "where": "Talk to Loyal Mergwin in his dining room in the Choral Chambers.",
+   "reward": "Pale Oil",
+   "verified": true
+  },
+  {
+   "id": "building-up-songclave",
+   "name": "Building Up Songclave",
+   "giver": "Caretaker",
+   "area": "songclave",
+   "act": 2,
+   "where": "Donate Rosaries on the Songclave wish wall.",
+   "reward": "Leads to Strengthening Songclave",
+   "verified": true
+  },
+  {
+   "id": "strengthening-songclave",
+   "name": "Strengthening Songclave",
+   "giver": "Caretaker",
+   "area": "songclave",
+   "act": 2,
+   "where": "Donate Rosaries on the Songclave wish wall.",
+   "reward": "Leads to The Lost Merchant",
+   "verified": true
+  },
+  {
+   "id": "the-wandering-merchant",
+   "name": "The Wandering Merchant",
+   "giver": "Residents of Songclave",
+   "area": "songclave",
+   "act": 2,
+   "where": "Take it from the Songclave wish wall and find Jubilana.",
+   "reward": "Jubilana opens her shop in Songclave",
+   "verified": true
+  },
+  {
+   "id": "the-lost-merchant",
+   "name": "The Lost Merchant",
+   "giver": "Jubilana",
+   "area": "songclave",
+   "act": 2,
+   "where": "Take it from the Songclave wish wall.",
+   "reward": "Jubilana sells more items",
+   "verified": true
+  },
+  {
+   "id": "fine-pins",
+   "name": "Fine Pins",
+   "giver": "Residents of Songclave",
+   "area": "songclave",
+   "act": 2,
+   "where": "Hunt wish from the Songclave wish wall.",
+   "reward": "Heavy Rosary Necklace",
+   "verified": true
+  },
+  {
+   "id": "cloaks-of-the-choir",
+   "name": "Cloaks of the Choir",
+   "giver": "Residents of Songclave",
+   "area": "songclave",
+   "act": 2,
+   "where": "Hunt wish from the Songclave wish wall.",
+   "reward": "Heavy Rosary Necklace",
+   "verified": true
+  },
+  {
+   "id": "broodfeast",
+   "name": "Broodfeast",
+   "giver": "Huntress",
+   "area": "putrified-ducts",
+   "act": 2,
+   "where": "Talk to the Huntress in the Putrified Ducts. (In Act 3 this becomes Runtfeast.)",
+   "reward": "Longclaw",
+   "verified": true
+  },
+  {
+   "id": "runtfeast",
+   "name": "Runtfeast",
+   "giver": "Huntress",
+   "area": "putrified-ducts",
+   "act": 3,
+   "where": "The Act 3 version of Broodfeast, from the Huntress in the Putrified Ducts. You can only do one of the two.",
+   "reward": "Longclaw",
+   "verified": true
+  },
+  {
+   "id": "savage-beastfly",
+   "name": "Savage Beastfly",
+   "giver": "Residents of Bellhart",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Grand Hunt from the Bellhart wish wall; the beast is in Far Fields.",
+   "reward": "Mask Shard",
+   "verified": true
+  },
+  {
+   "id": "final-audience",
+   "name": "Final Audience",
+   "giver": "Second Sentinel",
+   "area": "songclave",
+   "act": 2,
+   "where": "Take it from the Songclave wish wall.",
+   "reward": "Reserve Bind",
+   "verified": true
+  },
+  {
+   "id": "the-wailing-mother",
+   "name": "The Wailing Mother",
+   "giver": "Residents of Songclave",
+   "area": "songclave",
+   "act": 2,
+   "where": "Grand Hunt from the Songclave wish wall; the target is in The Slab.",
+   "reward": "Heavy Rosary Necklace",
+   "verified": true
+  },
+  {
+   "id": "rite-of-rebirth",
+   "name": "Rite of Rebirth",
+   "giver": "Greyroot",
+   "area": "shellwood",
+   "act": 2,
+   "where": "Talk to Greyroot in Shellwood. Opens the Chapel of the Witch.",
+   "reward": "Cursed Crest",
+   "verified": true
+  },
+  {
+   "id": "infestation-operation",
+   "name": "Infestation Operation",
+   "giver": "Yarnaby",
+   "area": "greymoor",
+   "act": 2,
+   "where": "Talk to Yarnaby in western Greymoor.",
+   "reward": "Witch Crest",
+   "verified": true
+  },
+  {
+   "id": "balm-for-the-wounded",
+   "name": "Balm for the Wounded",
+   "giver": "Sherma",
+   "area": "songclave",
+   "act": 2,
+   "where": "Take it from the Songclave wish wall for Sherma.",
+   "reward": "Spool Fragment",
+   "verified": true
+  },
+  {
+   "id": "trails-end",
+   "name": "Trail's End",
+   "giver": "Shakra",
+   "area": "bilewater",
+   "act": 2,
+   "where": "Take it from the Bellhart wish wall; follow Shakra's trail to Bilewater.",
+   "reward": "Throwing Ring",
+   "verified": true
+  },
+  {
+   "id": "silk-and-soul",
+   "name": "Silk and Soul",
+   "giver": "Caretaker",
+   "area": "songclave",
+   "act": 2,
+   "where": "From the Bellhart wish wall or the Caretaker in Songclave, after many other wishes are done.",
+   "reward": "Starts the hunt for the Soul Snare (Act 3 path)",
+   "verified": true
+  },
+  {
+   "id": "dark-hearts",
+   "name": "Dark Hearts",
+   "giver": "Residents of Bellhart",
+   "area": "bellhart",
+   "act": 3,
+   "where": "Hunt wish from the Bellhart wish wall.",
+   "reward": "Mask Shard",
+   "verified": true
+  },
+  {
+   "id": "fatal-resolve",
+   "name": "Fatal Resolve",
+   "giver": "Pinstress",
+   "area": "blasted-steps",
+   "act": 3,
+   "where": "Take it from the Bellhart wish wall (Pinstress's note in the Blasted Steps).",
+   "reward": "Pin Badge",
+   "verified": true
+  },
+  {
+   "id": "ecstasy-of-the-end",
+   "name": "Ecstasy of the End",
+   "giver": "Mooshka",
+   "area": "putrified-ducts",
+   "act": 3,
+   "where": "Take it from the Bellhart wish wall for Mooshka in Fleatopia. Play the flea games.",
+   "reward": "Pale Oil",
+   "verified": true
+  },
+  {
+   "id": "pain-anguish-and-misery",
+   "name": "Pain, Anguish and Misery",
+   "giver": "Tormented Trobbio",
+   "area": "songclave",
+   "act": 3,
+   "where": "Take it from the Songclave wish wall.",
+   "reward": "Dark Mirror",
+   "verified": true
+  },
+  {
+   "id": "heros-call",
+   "name": "Hero's Call",
+   "giver": "Residents of Bellhart",
+   "area": "blasted-steps",
+   "act": 3,
+   "where": "Take it from the Bellhart wish wall.",
+   "reward": "Hero's Memento",
+   "verified": true
+  },
+  {
+   "id": "sprint-fastest-in-pharloom",
+   "name": "SPRINT: Fastest in Pharloom",
+   "giver": "Sprintmaster Swift",
+   "area": "far-fields",
+   "act": 3,
+   "where": "From the Bellhart wish wall or talk to Sprintmaster Swift in eastern Far Fields. Win three races.",
+   "reward": "Rosary Necklace, Beast Shard, Mask Shard",
+   "verified": true
+  },
+  {
+   "id": "the-hidden-hunter",
+   "name": "The Hidden Hunter",
+   "giver": "Gilly",
+   "area": "far-fields",
+   "act": 3,
+   "where": "Grand Hunt from the Bellhart wish wall for Gilly of Far Fields.",
+   "reward": "Mask Shard",
+   "verified": true
+  },
+  {
+   "id": "advanced-alchemy",
+   "name": "Advanced Alchemy",
+   "giver": "Alchemist Zylotol",
+   "area": "wormways",
+   "act": 3,
+   "where": "Talk to Alchemist Zylotol in the Wormways again.",
+   "reward": "Plasmium Gland",
+   "verified": true
+  },
+  {
+   "id": "witness-passing-of-the-age",
+   "name": "WITNESS: Passing of the Age",
+   "giver": "Riddle Tablet (Mister Mushroom)",
+   "area": "putrified-ducts",
+   "act": 3,
+   "where": "Read the riddle tablet in the Putrified Ducts.",
+   "reward": "Passing of the Age",
+   "verified": true
+  },
+  {
+   "id": "steel-a-vassal-lost",
+   "name": "STEEL: A Vassal Lost",
+   "giver": "Steel Seer Zi",
+   "area": "blasted-steps",
+   "act": 3,
+   "where": "Talk to Steel Seer Zi in the Blasted Steps. Steel Soul mode only.",
+   "reward": "Growstone",
+   "verified": true
+  },
+  {
+   "id": "bone-bottom-supplies",
+   "name": "Bone Bottom Supplies",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Delivery from the couriers in Bellhart. Carry fragile goods without getting hit.",
+   "reward": "150 Rosaries",
+   "verified": true
+  },
+  {
+   "id": "pilgrims-rest-supplies",
+   "name": "Pilgrim's Rest Supplies",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Delivery from the couriers in Bellhart to Pilgrim's Rest.",
+   "reward": "180 Rosaries",
+   "verified": true
+  },
+  {
+   "id": "queens-egg",
+   "name": "Queen's Egg",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Delivery from the couriers in Bellhart to Styx.",
+   "reward": "260 Rosaries (290 in Act 3); Styx's nest grows",
+   "verified": true
+  },
+  {
+   "id": "songclave-supplies",
+   "name": "Songclave Supplies",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Delivery from the couriers in Bellhart to Songclave.",
+   "reward": "360 Rosaries (410 in Act 3)",
+   "verified": true
+  },
+  {
+   "id": "fleatopia-supplies",
+   "name": "Fleatopia Supplies",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Delivery from the couriers in Bellhart to Fleatopia.",
+   "reward": "410 Rosaries (480 in Act 3)",
+   "verified": true
+  },
+  {
+   "id": "liquid-lacquer",
+   "name": "Liquid Lacquer",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 2,
+   "where": "Delivery from the couriers in Bellhart.",
+   "reward": "560 Rosaries (650 in Act 3)",
+   "verified": true
+  },
+  {
+   "id": "survivors-camp-supplies",
+   "name": "Survivor's Camp Supplies",
+   "giver": "Couriers Tipp & Pill",
+   "area": "bellhart",
+   "act": 3,
+   "where": "Act 3 delivery from the couriers in Bellhart; replaces the Bone Bottom and Pilgrim's Rest runs.",
+   "reward": "180 Rosaries",
+   "verified": true
+  }
+ ],
+ "stations": [
+  {
+   "id": "bellway-bone-bottom",
+   "name": "Bone Bottom Bellway",
+   "kind": "bellway",
+   "area": "bone-bottom",
+   "where": "At the start of the corridor from Bone Bottom to The Marrow. Free.",
+   "verified": true
+  },
+  {
+   "id": "bellway-the-marrow",
+   "name": "The Marrow Bellway",
+   "kind": "bellway",
+   "area": "the-marrow",
+   "where": "In the upper corridor between The Marrow and Mosshome. Opens after beating the Bell Beast.",
+   "verified": true
+  },
+  {
+   "id": "bellway-deep-docks",
+   "name": "Deep Docks Bellway",
+   "kind": "bellway",
+   "area": "deep-docks",
+   "where": "On the lower of two middle paths on the left side of Deep Docks, just before a dead end. 50 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-far-fields",
+   "name": "Far Fields Bellway",
+   "kind": "bellway",
+   "area": "far-fields",
+   "where": "Follow the right wall of the long drop from Greymoor; third opening from the bottom. 50 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-greymoor",
+   "name": "Greymoor Bellway",
+   "kind": "bellway",
+   "area": "greymoor",
+   "where": "Right-most dead end on the lowest level of Greymoor. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-bellhart",
+   "name": "Bellhart Bellway",
+   "kind": "bellway",
+   "area": "bellhart",
+   "where": "Bottom level of Bellhart, in the passage linking Shellwood, Bellhart and Greymoor. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-shellwood",
+   "name": "Shellwood Bellway",
+   "kind": "bellway",
+   "area": "shellwood",
+   "where": "Along the corridor from Shellwood to the Blasted Steps. 60 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-blasted-steps",
+   "name": "Blasted Steps Bellway",
+   "kind": "bellway",
+   "area": "blasted-steps",
+   "where": "Right side of the middle of three drops toward the Sands of Karak. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-the-slab",
+   "name": "The Slab Bellway",
+   "kind": "bellway",
+   "area": "the-slab",
+   "where": "In the bottom passage between The Slab and Mount Fay. 50 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-grand-bellway",
+   "name": "Grand Bellway",
+   "kind": "bellway",
+   "area": "choral-chambers",
+   "where": "Right-most side of the bottom level of the Choral Chambers. 120 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-bilewater",
+   "name": "Bilewater Bellway",
+   "kind": "bellway",
+   "area": "bilewater",
+   "where": "Right-most side of the Exhaust Organ part of Bilewater. 120 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "bellway-putrified-ducts",
+   "name": "Putrified Ducts Bellway",
+   "kind": "bellway",
+   "area": "putrified-ducts",
+   "where": "On a platform past a drop in the corridor between the Memorium and the Putrified Ducts. 120 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-choral-chambers",
+   "name": "Choral Chambers Ventrica",
+   "kind": "ventrica",
+   "area": "choral-chambers",
+   "where": "Far left of the passage between the Choral Chambers and Whiteward, below the Citadel Spa. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-first-shrine",
+   "name": "First Shrine Ventrica",
+   "kind": "ventrica",
+   "area": "songclave",
+   "where": "In the Songclave part of the Choral Chambers, after dropping in from the Memorium. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-grand-bellway",
+   "name": "Grand Bellway Ventrica",
+   "kind": "ventrica",
+   "area": "choral-chambers",
+   "where": "Just right of the Grand Bellway, near the passage to the Underworks, below the Stage. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-high-halls",
+   "name": "High Halls Ventrica",
+   "kind": "ventrica",
+   "area": "high-halls",
+   "where": "Right side of the bottom level of the Forum in High Halls. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-memorium",
+   "name": "Memorium Ventrica",
+   "kind": "ventrica",
+   "area": "memorium",
+   "where": "Climb the long drop on the left side of the Memorium (needs Faydown Cloak). 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-underworks",
+   "name": "Underworks Ventrica",
+   "kind": "ventrica",
+   "area": "underworks",
+   "where": "Near the Cauldron: go left past a shaft, near where you get Clawline. 80 Rosaries.",
+   "verified": true
+  },
+  {
+   "id": "ventrica-terminus",
+   "name": "Terminus Ventrica",
+   "kind": "ventrica",
+   "area": "the-cradle",
+   "where": "Right-most side of the lower right of The Cradle, at the very top of the Cogwork Core line. Free.",
+   "verified": true
+  }
+ ]
+}

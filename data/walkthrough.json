@@ -1,0 +1,533 @@
+[
+ {
+  "id": "a1-01-wake-up-in-moss-grotto",
+  "act": 1,
+  "order": 1,
+  "title": "Wake up in Moss Grotto",
+  "area": "moss-grotto",
+  "text": "Hornet wakes up in Moss Grotto, the start of the game. Learn to jump, attack and heal (bind) with silk. Climb to the top of the area.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-02-beat-moss-mother",
+  "act": 1,
+  "order": 2,
+  "title": "Beat Moss Mother",
+  "area": "moss-grotto",
+  "text": "At the top of Moss Grotto you meet your first boss, Moss Mother. Jump over her dive and hit her when she lands. Beating her opens the way out.",
+  "bosses": [
+   "moss-mother"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-03-bone-bottom-town",
+  "act": 1,
+  "order": 3,
+  "title": "Bone Bottom town",
+  "area": "bone-bottom",
+  "text": "Head up into Bone Bottom, a little bug town. Rest at the bench to save. Check the Wish board for side quests and the shop for useful items.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-04-free-the-bell-beast",
+  "act": 1,
+  "order": 4,
+  "title": "Free the Bell Beast",
+  "area": "the-marrow",
+  "text": "Go through Mosshome into The Marrow. Fight the Bell Beast deep inside. When it's free, you can ride the Bellways to fast travel.",
+  "bosses": [
+   "bell-beast"
+  ],
+  "unlocks": "Bellway fast travel"
+ },
+ {
+  "id": "a1-05-get-swift-step",
+  "act": 1,
+  "order": 5,
+  "title": "Get Swift Step",
+  "area": "deep-docks",
+  "text": "Travel to the hot, lava-filled Deep Docks. Find the shrine with the Weaver statue to learn Swift Step. Now you can dash!",
+  "bosses": [],
+  "unlocks": "Swift Step (dash)"
+ },
+ {
+  "id": "a1-06-duel-with-lace",
+  "act": 1,
+  "order": 6,
+  "title": "Duel with Lace",
+  "area": "deep-docks",
+  "text": "At the end of Deep Docks, Lace challenges you. Dash past her lunges and stay away from the lava. Rest at the bench after the fight.",
+  "bosses": [
+   "lace-1"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-07-drifter-s-cloak-in-far-fields",
+  "act": 1,
+  "order": 7,
+  "title": "Drifter's Cloak in Far Fields",
+  "area": "far-fields",
+  "text": "Go on to the Far Fields. Find the Seamstress and get the Drifter's Cloak. Hold jump in the air to float and ride wind gusts.",
+  "bosses": [],
+  "unlocks": "Drifter's Cloak (glide)"
+ },
+ {
+  "id": "a1-08-beat-fourth-chorus",
+  "act": 1,
+  "order": 8,
+  "title": "Beat Fourth Chorus",
+  "area": "far-fields",
+  "text": "The giant Fourth Chorus wakes up in the middle of Far Fields once you have the cloak. Only its head takes damage. Float up and hit its face.",
+  "bosses": [
+   "fourth-chorus"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-09-optional-hunter-s-march",
+  "act": 1,
+  "order": 9,
+  "title": "Optional: Hunter's March",
+  "area": "hunters-march",
+  "text": "Hunter's March is a hard optional area full of tough bugs. At the Chapel of the Beast you can fight the Savage Beastfly. Win to get the Beast Crest.",
+  "bosses": [
+   "savage-beastfly",
+   "skarrgard"
+  ],
+  "unlocks": "Beast Crest (optional)"
+ },
+ {
+  "id": "a1-10-explore-greymoor",
+  "act": 1,
+  "order": 10,
+  "title": "Explore Greymoor",
+  "area": "greymoor",
+  "text": "Head into rainy Greymoor. You may meet Garmond and Zaza, two friendly fighters. Buy maps from Shakra when you hear her humming.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-11-beat-moorwing",
+  "act": 1,
+  "order": 11,
+  "title": "Beat Moorwing",
+  "area": "greymoor",
+  "text": "Moorwing guards the way from Greymoor into Bellhart. Stand on platforms and slash it as it swoops. Garmond and Zaza may help.",
+  "bosses": [
+   "moorwing"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-12-visit-bellhart",
+  "act": 1,
+  "order": 12,
+  "title": "Visit Bellhart",
+  "area": "bellhart",
+  "text": "Bellhart is a town full of bells. Rest, check the Wish board and look around. Then head west into Shellwood.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-13-shellwood-forest",
+  "act": 1,
+  "order": 13,
+  "title": "Shellwood forest",
+  "area": "shellwood",
+  "text": "Shellwood is a forest with white flowers. Bounce on the flowers with a down-slash to reach high places. Find the bench near the Bellway.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-14-beat-sister-splinter",
+  "act": 1,
+  "order": 14,
+  "title": "Beat Sister Splinter",
+  "area": "shellwood",
+  "text": "Sister Splinter lives at the north end of Shellwood. Dash away from her glowing claw and kill the stick bugs. She blocks the path to a big new power.",
+  "bosses": [
+   "sister-splinter"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-15-get-cling-grip",
+  "act": 1,
+  "order": 15,
+  "title": "Get Cling Grip",
+  "area": "shellwood",
+  "text": "Past Sister Splinter, a Weaver statue gives you Cling Grip. Now you can grab walls and wall-jump! Lots of old places open up.",
+  "bosses": [],
+  "unlocks": "Cling Grip (wall jump)"
+ },
+ {
+  "id": "a1-16-beat-widow-get-the-needolin",
+  "act": 1,
+  "order": 16,
+  "title": "Beat Widow, get the Needolin",
+  "area": "bellhart",
+  "text": "Climb into the bellveins from the top right of Shellwood to find Widow above Bellhart. Stay on one side and dodge the falling bells. Winning gives you the Needolin, a magic instrument.",
+  "bosses": [
+   "widow"
+  ],
+  "unlocks": "Needolin"
+ },
+ {
+  "id": "a1-17-optional-weavenest-atla",
+  "act": 1,
+  "order": 17,
+  "title": "Optional: Weavenest Atla",
+  "area": "weavenest-atla",
+  "text": "Below Bone Bottom on the east side is Weavenest Atla. Two Moss Mothers fight you here at once. Win to get the Weavelight tool.",
+  "bosses": [
+   "moss-mother-duo"
+  ],
+  "unlocks": "Weavelight (optional)"
+ },
+ {
+  "id": "a1-18-climb-into-blasted-steps",
+  "act": 1,
+  "order": 18,
+  "title": "Climb into Blasted Steps",
+  "area": "blasted-steps",
+  "text": "Go west from the Shellwood bench near the Bellway and wall-climb with Cling Grip. Welcome to the Blasted Steps, a dry rocky climb. The Great Conchflies hide in the sand here (optional).",
+  "bosses": [
+   "great-conchflies"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-19-ring-the-five-bellshrines",
+  "act": 1,
+  "order": 19,
+  "title": "Ring the five Bellshrines",
+  "area": "bellhart",
+  "text": "The Grand Gate only opens after all five Bellshrines in Pharloom have been rung. Check your map for any you missed. Then go back to the Grand Gate in the north-east of the Blasted Steps.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-20-beat-the-last-judge",
+  "act": 1,
+  "order": 20,
+  "title": "Beat the Last Judge",
+  "area": "blasted-steps",
+  "text": "Play the Needolin at the Grand Gate and the Last Judge appears. Jump over its fire waves and run from the explosion when it falls. Win to open the way to the Citadel.",
+  "bosses": [
+   "last-judge"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a1-21-secret-path-the-phantom",
+  "act": 1,
+  "order": 21,
+  "title": "Secret path: the Phantom",
+  "area": "exhaust-organ",
+  "text": "There is a secret second way into the Citadel. Go past Sinner's Road and The Mist to the Exhaust Organ and beat the Phantom. It gives the Cross Stitch silk skill.",
+  "bosses": [
+   "phantom"
+  ],
+  "unlocks": "Cross Stitch (optional)"
+ },
+ {
+  "id": "a2-22-enter-the-citadel",
+  "act": 2,
+  "order": 22,
+  "title": "Enter the Citadel",
+  "area": "choral-chambers",
+  "text": "Act 2 begins! Go through the Grand Gate up into the Citadel. Explore the Choral Chambers and find a bench and the Bellway.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a2-23-songclave",
+  "act": 2,
+  "order": 23,
+  "title": "Songclave",
+  "area": "songclave",
+  "text": "Find Songclave, a safe place for the bugs you rescued. It has a Wish board and friendly shops. Come back here often.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a2-24-beat-the-cogwork-dancers",
+  "act": 2,
+  "order": 24,
+  "title": "Beat the Cogwork Dancers",
+  "area": "cogwork-core",
+  "text": "Fight the Cogwork Dancers in the Citadel. Watch their dance patterns and hit whoever comes close. Winning starts the Threefold Melody quest: find three melodies.",
+  "bosses": [
+   "cogwork-dancers"
+  ],
+  "unlocks": "Threefold Melody quest"
+ },
+ {
+  "id": "a2-25-vaultkeeper-s-melody",
+  "act": 2,
+  "order": 25,
+  "title": "Vaultkeeper's Melody",
+  "area": "whispering-vaults",
+  "text": "Go to the Whispering Vaults, a giant library. Find the Vaultkeeper's Melody, the first of the three. Trobbio waits on The Stage as an optional boss.",
+  "bosses": [
+   "trobbio"
+  ],
+  "unlocks": "Vaultkeeper's Melody"
+ },
+ {
+  "id": "a2-26-get-clawline",
+  "act": 2,
+  "order": 26,
+  "title": "Get Clawline",
+  "area": "underworks",
+  "text": "Head down into the Underworks. Find the Clawline, a silk harpoon. Shoot it at hooks and enemies to zip across big gaps.",
+  "bosses": [],
+  "unlocks": "Clawline (harpoon)"
+ },
+ {
+  "id": "a2-27-faydown-cloak-on-mount-fay",
+  "act": 2,
+  "order": 27,
+  "title": "Faydown Cloak on Mount Fay",
+  "area": "mount-fay",
+  "text": "Climb up the icy Mount Fay. At the top you get the Faydown Cloak. Now you can double jump!",
+  "bosses": [],
+  "unlocks": "Faydown Cloak (double jump)"
+ },
+ {
+  "id": "a2-28-architect-s-melody",
+  "act": 2,
+  "order": 28,
+  "title": "Architect's Melody",
+  "area": "cogwork-core",
+  "text": "Go back to Cogwork Core and reach the top half. The Architect's Melody is the second melody.",
+  "bosses": [],
+  "unlocks": "Architect's Melody"
+ },
+ {
+  "id": "a2-29-conductor-s-melody",
+  "act": 2,
+  "order": 29,
+  "title": "Conductor's Melody",
+  "area": "high-halls",
+  "text": "In the High Halls, win a big ten-wave fight to earn the Conductor's Melody. Now you have all three melodies! The Second Sentinel is an optional boss here.",
+  "bosses": [
+   "second-sentinel"
+  ],
+  "unlocks": "Conductor's Melody"
+ },
+ {
+  "id": "a2-30-side-trip-sands-of-karak",
+  "act": 2,
+  "order": 30,
+  "title": "Side trip: Sands of Karak",
+  "area": "sands-of-karak",
+  "text": "With your new moves, explore the Sands of Karak. The Raging Conchfly guards the Coral Tower and Voltvyrm hides in the Voltnest. Both are optional for now.",
+  "bosses": [
+   "raging-conchfly",
+   "voltvyrm"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a2-31-side-trip-more-optional-bosses",
+  "act": 2,
+  "order": 31,
+  "title": "Side trip: more optional bosses",
+  "area": "the-slab",
+  "text": "Many other areas open now: The Slab, Whiteward, Wisp Thicket, Sinner's Road and Deep Docks. They hide optional bosses with great rewards. Visit them when you feel strong.",
+  "bosses": [
+   "first-sinner",
+   "broodmother",
+   "the-unravelled",
+   "father-of-the-flame",
+   "disgraced-chef-lugoli",
+   "forebrothers-signis-and-gron",
+   "garmond-and-zaza"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a2-32-beat-groal-in-bilewater",
+  "act": 2,
+  "order": 32,
+  "title": "Beat Groal in Bilewater",
+  "area": "bilewater",
+  "text": "Bilewater is a stinky swamp. Clear the enemy waves, then beat Groal the Great. Look in the hut one screen left for the Seeker's Soul, needed for Act 3.",
+  "bosses": [
+   "groal-the-great"
+  ],
+  "unlocks": "Seeker's Soul"
+ },
+ {
+  "id": "a2-33-silk-and-soul-wish",
+  "act": 2,
+  "order": 33,
+  "title": "Silk and Soul wish",
+  "area": "songclave",
+  "text": "Before the final fight, talk to the Caretaker in Songclave for the Silk and Soul Wish. Bring him three souls and the Snare Setter tool. The Maiden's Soul is in Bone Bottom, the Hermit's Soul in Bellhart, and the Snare Setter in Weavenest Atla.",
+  "bosses": [],
+  "unlocks": "Soul Snare"
+ },
+ {
+  "id": "a2-34-lace-in-the-cradle",
+  "act": 2,
+  "order": 34,
+  "title": "Lace in The Cradle",
+  "area": "the-cradle",
+  "text": "With all three melodies, ride the lift up to The Cradle. Lace fights you again, faster than before. Wait for her attacks to end, then strike.",
+  "bosses": [
+   "lace-2"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a2-35-beat-grand-mother-silk",
+  "act": 2,
+  "order": 35,
+  "title": "Beat Grand Mother Silk",
+  "area": "the-cradle",
+  "text": "At the top waits Grand Mother Silk. Use Clawline to move and dodge the silk webs. If you have the Soul Snare, play the Needolin when asked to start Act 3.",
+  "bosses": [
+   "grand-mother-silk"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a3-36-a-changed-pharloom",
+  "act": 3,
+  "order": 36,
+  "title": "A changed Pharloom",
+  "area": "songclave",
+  "text": "Act 3 begins after the credits. Load your save again. Some paths are closed and void-covered enemies hit for two masks, so be careful.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a3-37-beat-the-bell-eater",
+  "act": 3,
+  "order": 37,
+  "title": "Beat the Bell Eater",
+  "area": "the-marrow",
+  "text": "Call at any Bellway and the Bell Eater bursts out instead of the Bell Beast. Follow it down the hole and beat it. The Bell Beast's babies teach you the Beastling Call.",
+  "bosses": [
+   "bell-eater"
+  ],
+  "unlocks": "Beastling Call"
+ },
+ {
+  "id": "a3-38-silk-soar-in-the-abyss",
+  "act": 3,
+  "order": 38,
+  "title": "Silk Soar in The Abyss",
+  "area": "the-abyss",
+  "text": "Go to Deep Docks and down into The Abyss. There you learn Silk Soar, a super high jump. You will need it everywhere now.",
+  "bosses": [],
+  "unlocks": "Silk Soar (super jump)"
+ },
+ {
+  "id": "a3-39-the-snail-shamans",
+  "act": 3,
+  "order": 39,
+  "title": "The Snail Shamans",
+  "area": "moss-grotto",
+  "text": "Return to Moss Grotto. The Snail Shamans teach you a new Needolin song, the Elegy of the Deep. They ask you to find three Old Hearts.",
+  "bosses": [],
+  "unlocks": "Elegy of the Deep"
+ },
+ {
+  "id": "a3-40-heart-of-the-woods",
+  "act": 3,
+  "order": 40,
+  "title": "Heart of the Woods",
+  "area": "grand-gate",
+  "text": "Use Silk Soar in the broken lift shaft west of the Underworks and break the wall. Beat Shrine Guardian Seth, then Nyleth. You get the Pollen Heart.",
+  "bosses": [
+   "shrine-guardian-seth",
+   "nyleth"
+  ],
+  "unlocks": "Pollen Heart"
+ },
+ {
+  "id": "a3-41-heart-of-might",
+  "act": 3,
+  "order": 41,
+  "title": "Heart of Might",
+  "area": "coral-tower",
+  "text": "In the Sands of Karak, beat the Raging Conchfly if you haven't yet. Climb the Coral Tower through its battle stages and beat Crust King Khann. You get the Encrusted Heart.",
+  "bosses": [
+   "raging-conchfly",
+   "crust-king-khann"
+  ],
+  "unlocks": "Encrusted Heart"
+ },
+ {
+  "id": "a3-42-heart-of-the-wild",
+  "act": 3,
+  "order": 42,
+  "title": "Heart of the Wild",
+  "area": "far-fields",
+  "text": "Go to Hunter's March and Silk Soar up at the ant statue into a new part of Far Fields. Win the battle trials, then beat Skarrsinger Karmelita. You get the Hunter's Heart.",
+  "bosses": [
+   "skarrsinger-karmelita"
+  ],
+  "unlocks": "Hunter's Heart"
+ },
+ {
+  "id": "a3-43-optional-lost-verdania",
+  "act": 3,
+  "order": 43,
+  "title": "Optional: Lost Verdania",
+  "area": "verdania",
+  "text": "Free the Green Prince in Sinner's Road to reach Lost Verdania. Beat Palestag, then the Clover Dancers. You get a bonus fourth heart, the Conjoined Heart.",
+  "bosses": [
+   "palestag",
+   "clover-dancers"
+  ],
+  "unlocks": "Conjoined Heart (optional)"
+ },
+ {
+  "id": "a3-44-optional-act-3-hunts",
+  "act": 3,
+  "order": 44,
+  "title": "Optional: Act 3 hunts",
+  "area": "greymoor",
+  "text": "Act 3 has many new Wishes and secret bosses. Try the Crawfather, Lost Garmond, Tormented Trobbio, Pinstress, Gurr, Plasmified Zango and the Watcher at the Edge. They give mementos and tools.",
+  "bosses": [
+   "crawfather",
+   "lost-garmond",
+   "tormented-trobbio",
+   "pinstress",
+   "gurr-the-outcast",
+   "plasmified-zango",
+   "watcher-at-the-edge"
+  ],
+  "unlocks": ""
+ },
+ {
+  "id": "a3-45-back-to-the-shamans",
+  "act": 3,
+  "order": 45,
+  "title": "Back to the Shamans",
+  "area": "moss-grotto",
+  "text": "Bring the Old Hearts back to the Snail Shamans in Moss Grotto. They get you ready for the final journey. Check the wiki for the Everbloom if you want the best ending.",
+  "bosses": [],
+  "unlocks": ""
+ },
+ {
+  "id": "a3-46-final-boss-lost-lace",
+  "act": 3,
+  "order": 46,
+  "title": "Final boss: Lost Lace",
+  "area": "the-abyss",
+  "text": "Go back to Deep Docks and down into The Abyss. Lost Lace is the last and hardest boss. Dodge the void tendrils and hit her after she parries. Good luck, Hornet!",
+  "bosses": [
+   "lost-lace"
+  ],
+  "unlocks": ""
+ }
+]
