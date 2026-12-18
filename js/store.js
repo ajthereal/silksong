@@ -256,6 +256,15 @@ export function seedFirstRun() {
   progress = {};
   const seeded = all('boss').filter((b) => b.beforeBlastedSteps);
   for (const b of seeded) progress[b.key] = true;
+  // Also tick Act 1 walkthrough steps before Blasted Steps, when all their bosses were ticked above.
+  const steps = all('step').filter((s) => Number(s.act) === 1);
+  const firstBS = Math.min(...steps.filter((s) => s.area === 'blasted-steps').map((s) => Number(s.order) || 0));
+  const beaten = new Set(seeded.map((b) => b.id));
+  for (const s of steps) {
+    const optional = /^optional/i.test(s.name || s.title || '');
+    const bosses = Array.isArray(s.bosses) ? s.bosses : [];
+    if (Number(s.order) < firstBS && !optional && bosses.every((id) => beaten.has(id))) progress[s.key] = true;
+  }
   save();
   storage.set(KEYS.seeded, '1');
   if (!storage.get(KEYS.area)) storage.set(KEYS.area, 'blasted-steps');

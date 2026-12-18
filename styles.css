@@ -524,3 +524,7 @@ body[data-route="map"] .view { padding: 0; min-height: 0; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
 }
+details.small-note > summary { cursor: pointer; list-style: none; min-height: 44px; display: flex; align-items: center; }
+details.small-note > summary::-webkit-details-marker { display: none; }
+details.small-note > summary::after { content: "◆ tap to read"; margin-left: auto; font-size: .75rem; color: #a8998a; font-style: normal; }
+details.small-note[open] > summary::after { content: "◇ hide"; }

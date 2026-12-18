@@ -15,7 +15,7 @@ export default function hundred() {
   const notes = S.db.completionNotes;
   const html = `<div class="page">
     <div class="count-card frame" id="hHead">${head()}</div>
-    ${notes.length ? `<aside class="note frame small-note"><h2 class="note-h">What counts for 100%</h2><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></aside>` : ''}
+    ${notes.length ? `<details class="note frame small-note"><summary class="note-h">What counts for 100%</summary><ul>${notes.map((n) => `<li>${esc(n)}</li>`).join('')}</ul></details>` : ''}
     <div class="sections">
       ${sections.map(({ type, items: list }) => {
         const d = S.countDone(list);
