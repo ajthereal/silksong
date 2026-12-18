@@ -1,5 +1,5 @@
 // Offline support. Bump VERSION when the app shell changes.
-const VERSION = 'v1.0.0';
+const VERSION = 'v1.0.1';
 const SHELL = `ss-shell-${VERSION}`;
 const DATA = `ss-data-${VERSION}`;
 const IMG = 'ss-img-v1';

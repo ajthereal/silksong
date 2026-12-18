@@ -101,7 +101,7 @@
   "area": "bellhart",
   "act": 1,
   "required": true,
-  "beforeBlastedSteps": false,
+  "beforeBlastedSteps": true,
   "reward": "Needolin, frees Bellhart",
   "where": "The room above Bellhart town. Climb in through the bellveins at the top right of Shellwood.",
   "tips": "Stay to one side of the arena. Stand between the silk lines when bells rain down. Her charge is very fast, so keep some distance.",
